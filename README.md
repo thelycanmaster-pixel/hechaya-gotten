@@ -1,0 +1,2 @@
+# hechaya-gotten
+Geliştirilicek
